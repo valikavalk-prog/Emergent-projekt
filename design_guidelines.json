@@ -1,0 +1,179 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "vibe": "Premium Monaco Casino Lounge, sophisticated, trustworthy, high-end",
+  "colors": {
+    "background": {
+      "default": "#0D0D11",
+      "surface": "#141419",
+      "surface_glass": "rgba(20, 20, 25, 0.7)",
+      "card": "#18181F"
+    },
+    "primary": {
+      "default": "#D4AF37",
+      "hover": "#E5C158",
+      "active": "#B08D28",
+      "glow": "rgba(212, 175, 55, 0.4)"
+    },
+    "secondary": {
+      "default": "#722F37",
+      "hover": "#8B3A42",
+      "active": "#5A222B",
+      "glow": "rgba(114, 47, 55, 0.4)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.08)",
+      "focus": "#D4AF37",
+      "glass": "rgba(255, 255, 255, 0.12)"
+    },
+    "status": {
+      "success": "#22C55E",
+      "warning": "#EAB308",
+      "error": "#EF4444"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "'Cormorant Garamond', serif",
+        "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      },
+      "body": {
+        "family": "'Outfit', sans-serif",
+        "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      },
+      "mono": {
+        "family": "'JetBrains Mono', monospace",
+        "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-none font-medium",
+      "h2": "text-3xl md:text-4xl lg:text-5xl tracking-tight font-medium",
+      "h3": "text-2xl md:text-3xl tracking-tight font-medium",
+      "h4": "text-xl font-medium",
+      "body": "text-base leading-relaxed font-light",
+      "small": "text-sm uppercase tracking-widest font-medium"
+    }
+  },
+  "layout_and_spacing": {
+    "grid": {
+      "bento_marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 md:gap-12",
+      "bento_dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6"
+    },
+    "spacing": {
+      "section_y": "py-24 md:py-32",
+      "container_px": "px-6 md:px-12 lg:px-24",
+      "card_p": "p-8 md:p-10"
+    },
+    "textures": {
+      "noise": "bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iMC44NSIgbnVtT2N0YXZlcz0iMyIgc3RpdGNoVGlsZXM9InN0aXRjaCIvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbHRlcj0idXJsKCNuKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==')]"
+    }
+  },
+  "components": {
+    "Hero": {
+      "style": "Full height or min-h-[90vh], cinematic background image with a heavy black/anthracite overlay (bg-black/60) and grain texture. Use H1 in Cormorant Garamond with a subtle text shadow.",
+      "layout": "Asymmetric. Large text on the left, floating AI bonus chatbot CTA widget on the right.",
+      "cta": "Primary button: Gold background, dark text, hover scales up + inner glow. Sticky mobile CTA 'JÁTSSZ MOST'."
+    },
+    "Navbar": {
+      "style": "Glassmorphism. backdrop-blur-2xl, bg-[#0D0D11]/70, border-b border-white/10.",
+      "layout": "Sticky z-50. Left: Elegant logo. Center: Hidden on mobile, visible on desktop. Right: Auth/Account CTA.",
+      "interaction": "Smooth dropdowns for Casino/Sports menus using Shadcn."
+    },
+    "CasinoCard": {
+      "style": "Crystal Glassmorphism. bg-[#18181F]/80, backdrop-blur-xl, border border-white/10.",
+      "layout": "Flex column or row depending on grid. Must include badges. Large casino logo area.",
+      "badges": "Burgundy bg with Gold text. Add 'animate-pulse' for 'HOT' or 'Új' tags.",
+      "interaction": "Hover: border-gold/50, -translate-y-1, shadow-[0_8px_32px_rgba(212,175,55,0.15)]."
+    },
+    "BonusCard": {
+      "style": "Solid dark card with subtle gold top border (border-t-2 border-t-[#D4AF37]).",
+      "typography": "Use JetBrains Mono for countdown timers and promo codes (e.g., 'BNSVDSZ2026').",
+      "interaction": "Click-to-copy promo code with a Sonner toast notification."
+    },
+    "Calculators": {
+      "style": "Control Room Grid. Dense, precise.",
+      "layout": "Shadcn UI custom forms. Inputs: bg-[#0D0D11], border-white/10, focus:ring-1 focus:ring-[#D4AF37].",
+      "typography": "Outfit for labels, JetBrains Mono for output numbers."
+    },
+    "ArticleCard": {
+      "style": "Bento Grid Tetris mode. Image heavy.",
+      "image": "Max overlay opacity bg-black/40. Hover: image scale-105.",
+      "typography": "H3 in Cormorant Garamond."
+    },
+    "NewsletterForm": {
+      "style": "Premium box with radial gradient: bg-gradient-to-br from-[#722F37]/80 to-[#0D0D11], border border-[#D4AF37]/30.",
+      "layout": "Generous padding p-12. Input fields with gold focus rings.",
+      "button": "Gold CTA button. 'Feliratkozás'."
+    },
+    "AIChatbotWidget": {
+      "style": "Floating bottom-right. Circular or pill-shaped. Dark bg, gold icon.",
+      "animation": "Tracing beam border effect or constant slow outer glow pulse (shadow-[0_0_15px_rgba(212,175,55,0.4)]).",
+      "text": "Szerezd meg a legjobb bónuszt!"
+    },
+    "Footer": {
+      "style": "Deepest anthracite bg-[#08080A]. Generous py-32.",
+      "layout": "Includes Responsible Gambling center links (18+ icon prominently displayed). Grid columns for links.",
+      "typography": "Small, muted text for SEO and legal disclaimers."
+    }
+  },
+  "animation": {
+    "transition_default": "transition-all duration-300 ease-in-out",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-xl",
+    "pulse_glow": "animate-[pulse_3s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  },
+  "media": {
+    "icons": {
+      "library": "@phosphor-icons/react",
+      "style": "Duotone weight for high-end luxury feel."
+    },
+    "images": {
+      "hero_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/98231af7-a1e6-4b7b-ba0a-00803f2589ea/images/1d432243f8296e5d73a3237a91b9d2cd48abe1ff3613a6899e9651f66f8e8328.png",
+        "description": "Abstract dark luxury casino background, deep anthracite base, gold floating particles, burgundy streaks.",
+        "usage": "Hero section background with overlay"
+      },
+      "casino_interior": {
+        "url": "https://images.unsplash.com/photo-1771775751191-5c5e56dd1be6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3Nzg4NzcxOTR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "People gambling at tables in a lavish casino",
+        "usage": "About Us or premium casino review featured image"
+      },
+      "roulette_close": {
+        "url": "https://images.unsplash.com/photo-1759701547315-cc8b7f2100f3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjYXNpbm8lMjByb3VsZXR0ZXxlbnwwfHx8fDE3Nzg4NzcxOTR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Close-up of a roulette wheel",
+        "usage": "Casino Game Guides header"
+      },
+      "poker_cards": {
+        "url": "https://images.unsplash.com/photo-1771860824036-7a9104546395?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxjYXNpbm8lMjBibGFja2phY2slMjBkYXJrfGVufDB8fHx8MTc3ODg3NzIwMXww&ixlib=rb-4.1.0&q=85",
+        "description": "Scattered playing cards on a dark wooden surface",
+        "usage": "Poker or Blackjack article thumbnails"
+      },
+      "sports_betting": {
+        "url": "https://images.pexels.com/photos/15779126/pexels-photo-15779126.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Aerial view of an illuminated sports stadium at night",
+        "usage": "Sports betting top list hero or article banner"
+      }
+    }
+  },
+  "testing": {
+    "attribute": "data-testid",
+    "instructions": "All interactive elements (buttons, links, form inputs, casino card CTAs, calculator submit buttons, chatbot triggers) MUST include a kebab-case data-testid describing their role. E.g., data-testid='hero-cta-button', data-testid='casino-card-play-now'."
+  },
+  "instructions_to_main_agent": [
+    "Install and use Google Fonts: 'Cormorant Garamond' for all headings, 'Outfit' for UI/Body, 'JetBrains Mono' for numbers.",
+    "Install @phosphor-icons/react for duotone luxury icons.",
+    "Avoid using Inter, Roboto, or Space Grotesk completely.",
+    "Implement glassmorphism for Casino Cards and Navbar using backdrop-blur-xl and thin borders.",
+    "Apply the noise texture variable as a low-opacity overlay on dark background sections to avoid flat color.",
+    "Implement Shadcn UI for forms, tabs, dropdowns, but heavily customize them with dark theme variables.",
+    "Ensure 'Új', 'HOT', and 'Exkluzív' badges use the pulse animation.",
+    "Sticky mobile CTA buttons for 'JÁTSSZ MOST' (Play Now) are mandatory.",
+    "Maintain strict APCA/WCAG contrast ratios, using the specified #D4AF37 Gold for accents against the dark background."
+  ]
+}
